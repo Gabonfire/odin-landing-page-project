@@ -47,3 +47,7 @@ body{
 }
 
 /* Hero Main styles */
+.flex-hero-main{
+    display: flex;
+        flex-flow: row nowrap;
+}
