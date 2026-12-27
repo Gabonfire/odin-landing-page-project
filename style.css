@@ -12,7 +12,7 @@ body{
 }
 /* Dark background color (header, hero section and footer): #1F2937 */
 
-
+/* Header styles */
 .flex-header{
     background-color: #1F2937;
     padding: 8px 16px;
@@ -44,3 +44,5 @@ body{
     color: #F9FAF8;
     text-decoration: none;
 }
+
+/* Hero Main styles */
