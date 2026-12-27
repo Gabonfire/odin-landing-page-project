@@ -41,7 +41,8 @@ body{
 }
 
 .header-link a{
-    color: #F9FAF8;
+    color: #e5e7eb;
+    font-size: 18px;
     text-decoration: none;
 }
 
