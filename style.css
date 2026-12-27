@@ -49,23 +49,52 @@ body{
 /* Hero Main styles */
 .flex-hero-main{
     background-color: #1F2937;
+    padding: 32px;
     display: flex;
         flex-flow: row nowrap;
+        justify-content: space-around;
 }
 
-/* Flex-hero-main-text */
+/* Flex-hero-main-text (left container)*/
+.flex-hero-main-text{
+    padding: 0 12px;
+    flex-grow: 1;
+    flex-basis: 40%;
+    display: flex;
+        flex-flow: column nowrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 18px;
+}
+
 .flex-hero-main h1{
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
+    margin: 0;
 }
 
 .flex-hero-main p{
     font-size: 18px;
     color: #e5e7eb;
+    margin: 0;
 }
 
 .flex-hero-main-button{
+    margin: 0;
     background-color: #3882F6;
     color: #F9FAF8;
+    font-size: 18px;
+    padding: 12px;
+    border: 1px solid #2f2f37;
+    border-radius: 10px;
+    
+}
+
+/* (right container) */
+.flex-hero-main-image{
+    flex-grow: 1;
+    flex-basis: 40%;
+    display: flex;
+        justify-content: center;
 }
