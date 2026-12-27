@@ -5,10 +5,42 @@
 }
 
 body{
+    padding: 0;
+    margin: 0;
     display: flex;
         flex-flow: column nowrap;
 }
+/* Dark background color (header, hero section and footer): #1F2937 */
+
 
 .flex-header{
+    background-color: #1F2937;
+    padding: 8px 16px;
     display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-around;
+        align-items: center;
+        gap: 16px;
+        
+}
+
+/* Logo text: Font-size 24px Color #F9FAF8 */
+.header-div-logo{
+    font-size: 24px;
+    color: #F9FAF8;
+    
+}
+
+/* Ul header links */
+.flex-header-ul{
+    list-style: none;
+    padding: 0;
+    margin: 0; 
+    display: flex;
+        gap: 8px;
+}
+
+.header-link a{
+    color: #F9FAF8;
+    text-decoration: none;
 }
