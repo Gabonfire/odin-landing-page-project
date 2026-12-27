@@ -3,3 +3,12 @@
 *{
     font-family: Roboto, sans-serif;
 }
+
+body{
+    display: flex;
+        flex-flow: column nowrap;
+}
+
+.flex-header{
+    display: flex;
+}
