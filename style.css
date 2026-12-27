@@ -48,6 +48,24 @@ body{
 
 /* Hero Main styles */
 .flex-hero-main{
+    background-color: #1F2937;
     display: flex;
         flex-flow: row nowrap;
+}
+
+/* Flex-hero-main-text */
+.flex-hero-main h1{
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.flex-hero-main p{
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.flex-hero-main-button{
+    background-color: #3882F6;
+    color: #F9FAF8;
 }
