@@ -15,7 +15,7 @@ body{
 /* Header styles */
 .flex-header{
     background-color: #1F2937;
-    padding: 8px 16px;
+    padding: 16px 16px;
     display: flex;
         flex-flow: row nowrap;
         justify-content: space-around;
