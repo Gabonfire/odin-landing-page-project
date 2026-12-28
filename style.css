@@ -82,9 +82,11 @@ body{
 
 .flex-hero-main-button{
     margin: 0;
+    width: 130px;
     background-color: #3882F6;
     color: #F9FAF8;
     font-size: 18px;
+    font-weight: bold;
     padding: 12px;
     border: 1px solid #2f2f37;
     border-radius: 10px;
