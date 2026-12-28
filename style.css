@@ -100,3 +100,10 @@ body{
     display: flex;
         justify-content: center;
 }
+
+/* Information section */
+.flex-information-container{
+    display: flex;
+        flex-flow: column nowrap;
+        
+}
