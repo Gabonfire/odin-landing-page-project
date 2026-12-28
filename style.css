@@ -107,3 +107,9 @@ body{
         flex-flow: column nowrap;
         
 }
+
+.flex-information-title-container h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
