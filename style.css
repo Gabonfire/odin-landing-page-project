@@ -176,8 +176,12 @@ body{
         align-items: center;
 }
 
-.quote-text-container{
+.quote-container{
     max-width: 50%;
+}
+
+.quote-text-container{
+    
 }
 
 .quote-text-container p{
@@ -188,7 +192,7 @@ body{
 }
 
 .quote-author-container{
-    max-width: 50%;
+    
 }
 
 .quote-author-container p{
