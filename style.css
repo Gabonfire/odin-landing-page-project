@@ -166,6 +166,7 @@ body{
 /* Quote container section */
 
 .flex-quote-container{
+    background-color: #e5e7eb;
     flex-grow: 1;
     display: flex;
         flex-flow: column nowrap;
@@ -174,3 +175,10 @@ body{
         align-items: center;
 }
 
+.quote-text-container{
+    
+}
+
+.quote-author-container{
+
+}
