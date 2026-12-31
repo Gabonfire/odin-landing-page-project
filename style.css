@@ -168,6 +168,7 @@ body{
 .flex-quote-container{
     background-color: #e5e7eb;
     flex-grow: 1;
+    padding: 16px;
     display: flex;
         flex-flow: column nowrap;
         gap: 8px;
@@ -176,7 +177,7 @@ body{
 }
 
 .quote-text-container{
-    
+    max-width: 50%;
 }
 
 .quote-text-container p{
@@ -187,7 +188,7 @@ body{
 }
 
 .quote-author-container{
-
+    max-width: 50%;
 }
 
 .quote-author-container p{
