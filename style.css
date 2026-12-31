@@ -126,5 +126,15 @@ body{
 .flex-information-container-illustrations{
     display: flex;
         flex-flow: row nowrap;
-        
+        justify-content: center;
+        gap: 8px;
 }
+
+.flex-illus-container{
+    max-width: 350px;
+    flex-grow: 1;
+    display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+}
+
