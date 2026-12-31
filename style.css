@@ -139,8 +139,9 @@ body{
 }
 
 .img-container{
-    max-width: 200px;
-    height: 200px;
+    box-sizing: border-box;
+    max-width: 210px;
+    height: 210px;
     border-radius: 12px;
     border: 5px solid #3882F6;
     
