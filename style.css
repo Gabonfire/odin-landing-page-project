@@ -112,7 +112,7 @@ body{
 
 /* Information section */
 .flex-information-container{
-    padding: 36px;
+    padding: 36px 24px;
     display: flex;
         flex-flow: column nowrap;
         align-items: center;
