@@ -99,6 +99,15 @@ body{
     flex-basis: 40%;
     display: flex;
         justify-content: center;
+        align-items: center;
+}
+
+.main-img-container{
+    max-width: 100%;
+}
+
+.main-img-container img{
+    width: 100%;
 }
 
 /* Information section */
