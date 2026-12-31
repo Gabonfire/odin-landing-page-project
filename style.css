@@ -169,6 +169,7 @@ body{
     background-color: #e5e7eb;
     flex-grow: 1;
     padding: 24px;
+    flex-basis: 300px;
     display: flex;
         flex-flow: column nowrap;
         gap: 8px;
