@@ -116,7 +116,7 @@ body{
     display: flex;
         flex-flow: column nowrap;
         align-items: center;
-        gap: 18px;
+        gap: 24px;
         
 }
 
@@ -124,6 +124,8 @@ body{
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    padding: 0;
+    margin: 0;
 }
 
 .flex-information-container-illustrations{
