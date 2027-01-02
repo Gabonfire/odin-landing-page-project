@@ -227,3 +227,18 @@ body{
     flex-basis: 70%;
     flex-grow: 0;
 }
+
+.flex-blue-text-container{
+
+}
+
+.flex-blue-button-container button{
+    background-color: #3882F6;
+    color: #e5e7eb;
+    border-radius: 6px;
+    border: 2px solid #e5e7eb;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    padding: 4px 24px;
+}
