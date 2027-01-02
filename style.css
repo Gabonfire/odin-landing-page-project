@@ -232,6 +232,12 @@ body{
 
 }
 
+.flex-blue-text-container h3,.flex-blue-text-container p{
+    color: #e5e7eb;
+    margin: 0;
+    padding: 0;
+}
+
 .flex-blue-button-container button{
     background-color: #3882F6;
     color: #e5e7eb;
