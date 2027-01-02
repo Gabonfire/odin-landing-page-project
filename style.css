@@ -215,8 +215,15 @@ body{
 /* Call to action section */
 
 .flex-last-section-container{
+    padding: 48px 16px;
     display: flex;
         flex-flow: row nowrap;
         justify-content: center;
         align-items: center;
+}
+
+.flex-blue-container{
+    background-color: #3882F6;
+    flex-basis: 70%;
+    flex-grow: 0;
 }
