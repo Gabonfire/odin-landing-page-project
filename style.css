@@ -188,10 +188,6 @@ body{
         gap: 8px;
 }
 
-.quote-text-container{
-    
-}
-
 .quote-text-container p{
     font-size: 36px;
     font-weight: 300;
@@ -231,10 +227,6 @@ body{
     display: flex;
         justify-content: space-around;
         align-items: center;
-}
-
-.flex-blue-text-container{
-
 }
 
 .flex-blue-text-container h3,.flex-blue-text-container p{
