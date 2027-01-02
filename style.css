@@ -208,6 +208,18 @@ body{
     margin: 0;
 }
 
+.quote-author-container-two{
+    align-self: flex-end;
+}
+
+.quote-author-container-two p{
+    font-weight: bolder;
+    font-size: 16px;
+    color: #d5e7eb;
+    padding: 0;
+    margin: 0;
+}
+
 /* Call to action section */
 
 .flex-last-section-container{
