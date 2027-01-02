@@ -224,10 +224,13 @@ body{
 
 .flex-blue-container{
     background-color: #3882F6;
-    flex-basis: 70%;
+    flex-basis: 60%;
     flex-grow: 0;
     border-radius: 6px;
-    padding: 24px;
+    padding: 36px;
+    display: flex;
+        justify-content: space-around;
+        align-items: center;
 }
 
 .flex-blue-text-container{
