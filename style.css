@@ -211,3 +211,12 @@ body{
     padding: 0;
     margin: 0;
 }
+
+/* Call to action section */
+
+.flex-last-section-container{
+    display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        align-items: center;
+}
